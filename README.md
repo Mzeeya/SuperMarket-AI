@@ -1,7 +1,7 @@
 # Campus Mart Customer Assistant
 
 **Name:** Muhammad Zia ul haq
-**Roll number:** N/A
+**Roll number:** 12345
 **Class:** HCCDA AI 2
 
 An AI customer assistant for Campus Mart, a supermarket. It answers
@@ -15,7 +15,7 @@ answer, it says it does not know.
 |---|---|---|
 | `search_policy` (RAG tool) | `agent.py` | Splits `data/store_policy.txt` into chunks, embeds them with `nomic-embed-text`, and returns the 3 closest chunks to the question |
 | `check_stock` (MCP tool) | `stock_server.py` | MCP server (stdio) that returns price and quantity for a product, or "not found" |
-| Agent | `agent.py` | LangChain agent that chooses `search_policy`, `check_stock`, both, or no tool, and answers only from tool results |u
+| Agent | `agent.py` | LangChain agent that chooses `search_policy`, `check_stock`, both, or no tool, and answers only from tool results |
 
 ## Setup
 
