@@ -1,0 +1,8 @@
+langchain>=1.0
+langchain-mcp-adapters
+langchain-text-splitters
+langchain-ollama
+numpy
+langchain-google-genai   # only needed if you use Gemini
+python-dotenv            # optional, for a local .env file
+mcp<2                    # langchain-mcp-adapters does not support mcp 2.x yet

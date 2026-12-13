@@ -1,0 +1,17 @@
+# secrets - never commit
+.env
+*.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local starter-kit source used to copy the policy
+Lab2_Starter_Kit/
